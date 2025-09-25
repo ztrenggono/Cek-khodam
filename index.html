@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Cek Khodam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-Vz8b12pjz2g1lQdGfN50ySgvHJ2Ekiw71i0UNRY11qFTAnosxnJdQVh6+nQWmvMRGsiE09x30P3Iu7Ng2qz+Kg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="relative min-h-screen overflow-hidden text-violet-50">
+  <div id="tsparticles" class="absolute inset-0 -z-20"></div>
+  <div class="absolute inset-0 -z-10 overlay-gradient"></div>
+
+  <header class="px-6 py-6 md:px-12">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-3 animate__animated animate__fadeInDown">
+        <span class="portal-badge">ZT</span>
+        <span class="text-lg tracking-widest uppercase text-violet-200/80">Cek Khodam Gratis By Zaldi Trenggono</span>
+      </div>
+      <span class="text-sm text-violet-200/70 hidden md:block animate__animated animate__fadeInDown animate__delay-1s">"Tempat rahasia mencari diri yang tersembunyi."</span>
+    </div>
+  </header>
+
+  <main class="relative z-10 px-6 pb-16 md:px-12">
+    <div class="mx-auto grid max-w-6xl gap-10 rounded-3xl bg-white/5 p-8 backdrop-blur-xl shadow-2xl shadow-purple-900/40 md:grid-cols-[1.1fr_0.9fr]">
+      <section class="flex flex-col justify-center gap-8 animate__animated animate__fadeInLeft">
+        <div class="space-y-4">
+          <p class="text-sm uppercase tracking-[0.35em] text-violet-200/70">Portal Mistis</p>
+          <h1 class="title-font text-4xl font-semibold text-violet-50 md:text-5xl">
+            Portal Cek Khodam 
+          </h1>
+          <p class="text-base leading-relaxed text-violet-100/90 md:text-lg">
+            Ketik namamu, nyalakan ritual, dan biarkan alam gaib membisikkan khodam penuntunmu.
+            Jangan lupa hirup napas tenang sebelum menekan tombol.
+          </p>
+        </div>
+        <ul class="grid gap-3 text-sm text-violet-200/80 md:grid-cols-2">
+          <li class="flex items-center gap-3 rounded-2xl bg-white/5 px-4 py-3">
+            <span class="icon-glow">✨</span>
+            <span>Animasi lembut dan responsif siap memanjakan pandanganmu.</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-2xl bg-white/5 px-4 py-3">
+            <span class="icon-glow">🔮</span>
+            <span>Ritual dipersonalisasi dengan namamu sebagai pemanggil khodam.</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-2xl bg-white/5 px-4 py-3">
+            <span class="icon-glow">🌌</span>
+            <span>Latar partikel mistis yang responsif terhadap sentuhanmu.</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-2xl bg-white/5 px-4 py-3">
+            <span class="icon-glow">⚡</span>
+            <span>Hasil instan penuh kejutan dengan efek khusus dari SweetAlert2.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="glass-card animate__animated animate__fadeInRight" aria-label="Formulir cek khodam">
+        <div class="space-y-8">
+          <div class="space-y-1 text-center">
+            <h2 class="title-font text-2xl text-violet-50">Buka Portalmu</h2>
+            <p class="text-sm text-violet-200/80">Masukkan nama lengkap agar ritual lebih akurat.</p>
+          </div>
+          <div class="space-y-5">
+            <label class="block text-sm uppercase tracking-[0.3em] text-violet-200/70" for="nama">
+              Nama Penjelajah
+            </label>
+            <input id="nama" type="text" name="nama" autocomplete="off" placeholder="Contoh: Sahroni" class="w-full rounded-2xl border border-violet-200/20 bg-white/10 px-5 py-3 text-base text-violet-50 placeholder-violet-200/60 shadow-inner focus:border-transparent focus:outline-none focus:ring-2 focus:ring-violet-400/80 focus:ring-offset-2 focus:ring-offset-purple-900/40">
+            <button id="cekButton" type="button" class="portal-button">
+              Mulai Ritual
+            </button>
+            <button id="cobaLagi" type="button" class="portal-button-secondary hidden">
+              Reset Portal
+            </button>
+          </div>
+          <div class="rounded-2xl border border-violet-200/20 bg-white/5 p-5 text-xs leading-relaxed text-violet-200/70">
+            <p class="font-semibold uppercase tracking-[0.25em] text-violet-200">Tips Ritual</p>
+            <p class="mt-2">Portal lebih responsif bila kamu fokus dan percaya diri. Tekan Enter untuk memulai tanpa menyentuh tombol.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="relative z-10 px-6 pb-10 text-center text-xs text-violet-200/60 md:px-12">
+    <p>&copy; <span id="tahun"></span> Portal Cek Khodam. By Zaldi Trenggono</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
